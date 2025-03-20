@@ -5,7 +5,7 @@ Beware that AIO instance is meant to be non-lasting and will not provide the sam
 # Usages of an all-in-one Codabench instance. 
 There are several usages for an all in one instance 
 * Have full right over the administration of the platform
-* Ensure full power and security on all assets of the challenge : dataset, pages, codes, submission...  
+* Ensure full power and security on all assets of the challenge : datasets, pages, codes, submissions...  
 * Easy and quick to deploy, it should be easy to 
 
 
