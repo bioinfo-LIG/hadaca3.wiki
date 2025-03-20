@@ -9,8 +9,9 @@ There are several usages for an all in one instance
 * Easy and quick to deploy, it should be easy to 
 
 
-The main problem with having both the Django and Minio on the same VM is to get access to Minio without opening other ports than the usual 80 and 443. 
-The workaround proposed in this page is to set your Minio end point to your domain name and redirect Minio request with Caddy. 
+The main problem with having both the Django and Minio on the same VM is to get access to Minio without opening other ports than the usual 80 and 443 because the S3 API signature calculation algorithm does not support proxy schemes where you host the MinIO Server API such as example.net/s3/
+
+The workaround proposed in this page is to set your Minio end point to your domain name and redirect both buckets request using Caddy. 
 
 # Setup .env and Caddyfile of an AIO Codabench instance
 
