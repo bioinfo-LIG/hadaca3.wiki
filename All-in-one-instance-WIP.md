@@ -70,7 +70,7 @@ Set the Caddyfile such as :
 
 ```
 
-## Create a superuser from the CLI 
+# Create a superuser from the CLI 
 Create a super user foo with the password bar
 ```
 sudo docker compose exec django ./manage.py shell -c "from django.contrib.auth import get_user_model;UserModel = get_user_model(); user=UserModel.objects.create_user('foo', password='bar',email='1'); user.is_superuser = True ;  user.is_staff = True; user.save()" 
